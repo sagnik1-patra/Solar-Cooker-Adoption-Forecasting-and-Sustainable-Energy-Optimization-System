@@ -1,0 +1,41 @@
+Model,Parameter,Optimized_Value
+Ridge Regression,alpha,3.210513
+Decision Tree,max_depth,2.000000
+Decision Tree,min_samples_split,5.000000
+Decision Tree,min_samples_leaf,2.000000
+Random Forest,n_estimators,61.000000
+Random Forest,max_depth,2.000000
+Random Forest,min_samples_split,5.000000
+Random Forest,min_samples_leaf,6.000000
+Random Forest,max_features,0.329010
+Extra Trees,n_estimators,91.000000
+Extra Trees,max_depth,2.000000
+Extra Trees,min_samples_split,9.000000
+Extra Trees,min_samples_leaf,1.000000
+Extra Trees,max_features,0.330000
+Gradient Boosting,n_estimators,48.000000
+Gradient Boosting,learning_rate,0.012644
+Gradient Boosting,max_depth,5.000000
+Gradient Boosting,min_samples_leaf,8.000000
+Gradient Boosting,subsample,0.770413
+AdaBoost,n_estimators,40.000000
+AdaBoost,learning_rate,0.969686
+Support Vector Regression,C,0.289943
+Support Vector Regression,epsilon,0.007567
+Support Vector Regression,gamma,0.022223
+K-Nearest Neighbors,n_neighbors,20.000000
+K-Nearest Neighbors,p,2.000000
+XGBoost,n_estimators,30.000000
+XGBoost,learning_rate,0.005000
+XGBoost,max_depth,2.000000
+XGBoost,subsample,0.732632
+XGBoost,colsample_bytree,0.619930
+XGBoost,reg_alpha,5.419024
+XGBoost,reg_lambda,3.472974
+Artificial Neural Network,units_1,88.000000
+Artificial Neural Network,units_2,24.000000
+Artificial Neural Network,units_3,32.000000
+Artificial Neural Network,dropout,0.400000
+Artificial Neural Network,learning_rate,0.000293
+Artificial Neural Network,l2_strength,0.007267
+Artificial Neural Network,batch_size,31.000000

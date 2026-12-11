@@ -1,0 +1,35 @@
+Feature,Importance
+numeric_scaler__Year_Index,0.240056
+numeric_scaler__Year,0.220164
+numeric_scaler__Historical_Growth_Rate,0.217035
+numeric_scaler__Historical_Observation_Count,0.176437
+numeric_scaler__Year_Gap,0.036664
+numeric_scaler__Historical_Change,0.031401
+numeric_scaler__Historical_Mean,0.028344
+numeric_scaler__Historical_Std,0.015358
+numeric_scaler__Previous_Count,0.010973
+numeric_scaler__Rolling_Mean_3,0.008414
+numeric_scaler__Lag_2,0.007835
+numeric_scaler__Historical_Max,0.007319
+district_encoder__District_Barnala,0.000000
+district_encoder__District_Tarn Taran,0.000000
+district_encoder__District_Sri Muktsar Sahib,0.000000
+district_encoder__District_Sangrur,0.000000
+district_encoder__District_SBS Nagar,0.000000
+district_encoder__District_Amritsar,0.000000
+district_encoder__District_Rupnagar,0.000000
+district_encoder__District_Patiala,0.000000
+district_encoder__District_Pathankot,0.000000
+district_encoder__District_Moga,0.000000
+district_encoder__District_Mansa,0.000000
+district_encoder__District_Ludhiana,0.000000
+district_encoder__District_Kapurthala,0.000000
+district_encoder__District_Jalandhar,0.000000
+district_encoder__District_Hoshiarpur,0.000000
+district_encoder__District_Gurdaspur,0.000000
+district_encoder__District_Ferozepur,0.000000
+district_encoder__District_Fazilka,0.000000
+district_encoder__District_Fatehgarh Sahib,0.000000
+district_encoder__District_Faridkot,0.000000
+district_encoder__District_Bathinda,0.000000
+district_encoder__District_SAS Nagar,0.000000

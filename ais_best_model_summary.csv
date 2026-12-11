@@ -1,0 +1,2 @@
+Project,Optimization_Algorithm,Best_Overall_Model,Best_AIS_Model,Best_AIS_ML_Model,Total_Districts,Processed_Records,Training_Records,Validation_Records,Testing_Records,Validation_RMSE,R2,R2_Percentage,MAE,MSE,RMSE,SMAPE,Population_Size,Generations,Mutation_Rate,Clone_Factor
+AIS-Based Solar Cooker Adoption Forecasting and Sustainable Energy Optimization System,AIS - CLONALG,Artificial Neural Network,Artificial Neural Network,Gradient Boosting,22,272,162,44,66,9.098486,-128.980001,-12898.000116,18.862953,410.350086,20.257100,192.262147,10,8,0.250000,3

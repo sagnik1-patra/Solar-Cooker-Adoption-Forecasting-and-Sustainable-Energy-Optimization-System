@@ -1,0 +1,111 @@
+District,Forecast_Year,Predicted_Count,Rounded_Predicted_Count,Model,Optimization,Forecast_Type
+Amritsar,2023,44.264297,44,Artificial Neural Network,AIS,Recursive Experimental Forecast
+Barnala,2023,33.194469,33,Artificial Neural Network,AIS,Recursive Experimental Forecast
+Bathinda,2023,32.104259,32,Artificial Neural Network,AIS,Recursive Experimental Forecast
+Faridkot,2023,37.029900,37,Artificial Neural Network,AIS,Recursive Experimental Forecast
+Fatehgarh Sahib,2023,49.423599,49,Artificial Neural Network,AIS,Recursive Experimental Forecast
+Fazilka,2023,14.832374,15,Artificial Neural Network,AIS,Recursive Experimental Forecast
+Ferozepur,2023,46.417568,46,Artificial Neural Network,AIS,Recursive Experimental Forecast
+Gurdaspur,2023,41.715626,42,Artificial Neural Network,AIS,Recursive Experimental Forecast
+Hoshiarpur,2023,41.311504,41,Artificial Neural Network,AIS,Recursive Experimental Forecast
+Jalandhar,2023,31.316082,31,Artificial Neural Network,AIS,Recursive Experimental Forecast
+Kapurthala,2023,49.793007,50,Artificial Neural Network,AIS,Recursive Experimental Forecast
+Ludhiana,2023,32.114048,32,Artificial Neural Network,AIS,Recursive Experimental Forecast
+Mansa,2023,42.950516,43,Artificial Neural Network,AIS,Recursive Experimental Forecast
+Moga,2023,50.106724,50,Artificial Neural Network,AIS,Recursive Experimental Forecast
+Pathankot,2023,25.931499,26,Artificial Neural Network,AIS,Recursive Experimental Forecast
+Patiala,2023,32.036633,32,Artificial Neural Network,AIS,Recursive Experimental Forecast
+Rupnagar,2023,39.745338,40,Artificial Neural Network,AIS,Recursive Experimental Forecast
+SAS Nagar,2023,28.614489,29,Artificial Neural Network,AIS,Recursive Experimental Forecast
+SBS Nagar,2023,43.968727,44,Artificial Neural Network,AIS,Recursive Experimental Forecast
+Sangrur,2023,36.267277,36,Artificial Neural Network,AIS,Recursive Experimental Forecast
+Sri Muktsar Sahib,2023,31.618496,32,Artificial Neural Network,AIS,Recursive Experimental Forecast
+Tarn Taran,2023,34.139385,34,Artificial Neural Network,AIS,Recursive Experimental Forecast
+Amritsar,2024,83.341019,83,Artificial Neural Network,AIS,Recursive Experimental Forecast
+Barnala,2024,63.161919,63,Artificial Neural Network,AIS,Recursive Experimental Forecast
+Bathinda,2024,62.841751,63,Artificial Neural Network,AIS,Recursive Experimental Forecast
+Faridkot,2024,69.185020,69,Artificial Neural Network,AIS,Recursive Experimental Forecast
+Fatehgarh Sahib,2024,111.668312,112,Artificial Neural Network,AIS,Recursive Experimental Forecast
+Fazilka,2024,25.725924,26,Artificial Neural Network,AIS,Recursive Experimental Forecast
+Ferozepur,2024,81.849373,82,Artificial Neural Network,AIS,Recursive Experimental Forecast
+Gurdaspur,2024,86.808365,87,Artificial Neural Network,AIS,Recursive Experimental Forecast
+Hoshiarpur,2024,70.929588,71,Artificial Neural Network,AIS,Recursive Experimental Forecast
+Jalandhar,2024,65.542107,66,Artificial Neural Network,AIS,Recursive Experimental Forecast
+Kapurthala,2024,88.802940,89,Artificial Neural Network,AIS,Recursive Experimental Forecast
+Ludhiana,2024,60.114349,60,Artificial Neural Network,AIS,Recursive Experimental Forecast
+Mansa,2024,92.119720,92,Artificial Neural Network,AIS,Recursive Experimental Forecast
+Moga,2024,100.185478,100,Artificial Neural Network,AIS,Recursive Experimental Forecast
+Pathankot,2024,34.822189,35,Artificial Neural Network,AIS,Recursive Experimental Forecast
+Patiala,2024,63.636200,64,Artificial Neural Network,AIS,Recursive Experimental Forecast
+Rupnagar,2024,84.220695,84,Artificial Neural Network,AIS,Recursive Experimental Forecast
+SAS Nagar,2024,41.420593,41,Artificial Neural Network,AIS,Recursive Experimental Forecast
+SBS Nagar,2024,97.593735,98,Artificial Neural Network,AIS,Recursive Experimental Forecast
+Sangrur,2024,76.089447,76,Artificial Neural Network,AIS,Recursive Experimental Forecast
+Sri Muktsar Sahib,2024,55.513073,56,Artificial Neural Network,AIS,Recursive Experimental Forecast
+Tarn Taran,2024,65.756088,66,Artificial Neural Network,AIS,Recursive Experimental Forecast
+Amritsar,2025,182.751953,183,Artificial Neural Network,AIS,Recursive Experimental Forecast
+Barnala,2025,86.798737,87,Artificial Neural Network,AIS,Recursive Experimental Forecast
+Bathinda,2025,118.002533,118,Artificial Neural Network,AIS,Recursive Experimental Forecast
+Faridkot,2025,122.984085,123,Artificial Neural Network,AIS,Recursive Experimental Forecast
+Fatehgarh Sahib,2025,201.472214,201,Artificial Neural Network,AIS,Recursive Experimental Forecast
+Fazilka,2025,34.224499,34,Artificial Neural Network,AIS,Recursive Experimental Forecast
+Ferozepur,2025,160.975296,161,Artificial Neural Network,AIS,Recursive Experimental Forecast
+Gurdaspur,2025,135.780746,136,Artificial Neural Network,AIS,Recursive Experimental Forecast
+Hoshiarpur,2025,109.327171,109,Artificial Neural Network,AIS,Recursive Experimental Forecast
+Jalandhar,2025,117.865120,118,Artificial Neural Network,AIS,Recursive Experimental Forecast
+Kapurthala,2025,187.532196,188,Artificial Neural Network,AIS,Recursive Experimental Forecast
+Ludhiana,2025,118.976151,119,Artificial Neural Network,AIS,Recursive Experimental Forecast
+Mansa,2025,156.452530,156,Artificial Neural Network,AIS,Recursive Experimental Forecast
+Moga,2025,182.267181,182,Artificial Neural Network,AIS,Recursive Experimental Forecast
+Pathankot,2025,41.946808,42,Artificial Neural Network,AIS,Recursive Experimental Forecast
+Patiala,2025,126.501038,127,Artificial Neural Network,AIS,Recursive Experimental Forecast
+Rupnagar,2025,191.172379,191,Artificial Neural Network,AIS,Recursive Experimental Forecast
+SAS Nagar,2025,66.173843,66,Artificial Neural Network,AIS,Recursive Experimental Forecast
+SBS Nagar,2025,186.992767,187,Artificial Neural Network,AIS,Recursive Experimental Forecast
+Sangrur,2025,141.649765,142,Artificial Neural Network,AIS,Recursive Experimental Forecast
+Sri Muktsar Sahib,2025,82.974274,83,Artificial Neural Network,AIS,Recursive Experimental Forecast
+Tarn Taran,2025,89.869957,90,Artificial Neural Network,AIS,Recursive Experimental Forecast
+Amritsar,2026,1035.178833,1035,Artificial Neural Network,AIS,Recursive Experimental Forecast
+Barnala,2026,143.047806,143,Artificial Neural Network,AIS,Recursive Experimental Forecast
+Bathinda,2026,320.722778,321,Artificial Neural Network,AIS,Recursive Experimental Forecast
+Faridkot,2026,356.080292,356,Artificial Neural Network,AIS,Recursive Experimental Forecast
+Fatehgarh Sahib,2026,1494.041626,1494,Artificial Neural Network,AIS,Recursive Experimental Forecast
+Fazilka,2026,48.972271,49,Artificial Neural Network,AIS,Recursive Experimental Forecast
+Ferozepur,2026,648.174377,648,Artificial Neural Network,AIS,Recursive Experimental Forecast
+Gurdaspur,2026,365.274414,365,Artificial Neural Network,AIS,Recursive Experimental Forecast
+Hoshiarpur,2026,253.880875,254,Artificial Neural Network,AIS,Recursive Experimental Forecast
+Jalandhar,2026,287.694641,288,Artificial Neural Network,AIS,Recursive Experimental Forecast
+Kapurthala,2026,1086.065063,1086,Artificial Neural Network,AIS,Recursive Experimental Forecast
+Ludhiana,2026,286.267883,286,Artificial Neural Network,AIS,Recursive Experimental Forecast
+Mansa,2026,585.896729,586,Artificial Neural Network,AIS,Recursive Experimental Forecast
+Moga,2026,1121.220581,1121,Artificial Neural Network,AIS,Recursive Experimental Forecast
+Pathankot,2026,53.465885,53,Artificial Neural Network,AIS,Recursive Experimental Forecast
+Patiala,2026,344.323608,344,Artificial Neural Network,AIS,Recursive Experimental Forecast
+Rupnagar,2026,1437.103516,1437,Artificial Neural Network,AIS,Recursive Experimental Forecast
+SAS Nagar,2026,116.828804,117,Artificial Neural Network,AIS,Recursive Experimental Forecast
+SBS Nagar,2026,1242.022095,1242,Artificial Neural Network,AIS,Recursive Experimental Forecast
+Sangrur,2026,437.193329,437,Artificial Neural Network,AIS,Recursive Experimental Forecast
+Sri Muktsar Sahib,2026,147.790619,148,Artificial Neural Network,AIS,Recursive Experimental Forecast
+Tarn Taran,2026,144.684784,145,Artificial Neural Network,AIS,Recursive Experimental Forecast
+Amritsar,2027,2496755712.000000,2496755712,Artificial Neural Network,AIS,Recursive Experimental Forecast
+Barnala,2027,574.032104,574,Artificial Neural Network,AIS,Recursive Experimental Forecast
+Bathinda,2027,20027.986328,20028,Artificial Neural Network,AIS,Recursive Experimental Forecast
+Faridkot,2027,32735.906250,32736,Artificial Neural Network,AIS,Recursive Experimental Forecast
+Fatehgarh Sahib,2027,2627248324608.000000,2627248324608,Artificial Neural Network,AIS,Recursive Experimental Forecast
+Fazilka,2027,75.194275,75,Artificial Neural Network,AIS,Recursive Experimental Forecast
+Ferozepur,2027,3991418.250000,3991418,Artificial Neural Network,AIS,Recursive Experimental Forecast
+Gurdaspur,2027,39256.171875,39256,Artificial Neural Network,AIS,Recursive Experimental Forecast
+Hoshiarpur,2027,5133.488281,5133,Artificial Neural Network,AIS,Recursive Experimental Forecast
+Jalandhar,2027,10950.079102,10950,Artificial Neural Network,AIS,Recursive Experimental Forecast
+Kapurthala,2027,4792616448.000000,4792616448,Artificial Neural Network,AIS,Recursive Experimental Forecast
+Ludhiana,2027,10710.678711,10711,Artificial Neural Network,AIS,Recursive Experimental Forecast
+Mansa,2027,1561452.125000,1561452,Artificial Neural Network,AIS,Recursive Experimental Forecast
+Moga,2027,8599726080.000000,8599726080,Artificial Neural Network,AIS,Recursive Experimental Forecast
+Pathankot,2027,77.801155,78,Artificial Neural Network,AIS,Recursive Experimental Forecast
+Patiala,2027,24939.339844,24939,Artificial Neural Network,AIS,Recursive Experimental Forecast
+Rupnagar,2027,1154123825152.000000,1154123825152,Artificial Neural Network,AIS,Recursive Experimental Forecast
+SAS Nagar,2027,263.582367,264,Artificial Neural Network,AIS,Recursive Experimental Forecast
+SBS Nagar,2027,54133125120.000000,54133125120,Artificial Neural Network,AIS,Recursive Experimental Forecast
+Sangrur,2027,132471.109375,132471,Artificial Neural Network,AIS,Recursive Experimental Forecast
+Sri Muktsar Sahib,2027,541.609314,542,Artificial Neural Network,AIS,Recursive Experimental Forecast
+Tarn Taran,2027,538.456482,538,Artificial Neural Network,AIS,Recursive Experimental Forecast

@@ -1,0 +1,627 @@
+{
+    "project": {
+        "name": "AIS-Based Solar Cooker Adoption Forecasting and Sustainable Energy Optimization System",
+        "version": "1.0.0",
+        "domain": "Renewable Energy",
+        "problem_type": "Regression and Forecasting",
+        "created_at": "2026-12-11T16:38:16.031490",
+        "random_seed": 42,
+        "output_prefix": "ais_"
+    },
+    "dataset": {
+        "path": "C:\\Users\\sagni\\Downloads\\Solar Cooker Adoption Forecasting and Sustainable Energy Optimization System\\solarcooker.csv",
+        "original_rows": 23,
+        "original_columns": 14,
+        "processed_records": 272,
+        "district_count": 22,
+        "start_year": 2003,
+        "end_year": 2022,
+        "available_years": [
+            2003,
+            2004,
+            2007,
+            2008,
+            2013,
+            2015,
+            2016,
+            2017,
+            2018,
+            2019,
+            2020,
+            2021,
+            2022
+        ],
+        "aggregate_row_removed": "Punjab",
+        "missing_target_strategy": "drop"
+    },
+    "features": {
+        "input_features": [
+            "District",
+            "Year",
+            "Year_Index",
+            "Previous_Count",
+            "Year_Gap",
+            "Historical_Mean",
+            "Historical_Std",
+            "Historical_Max",
+            "Rolling_Mean_3",
+            "Lag_2",
+            "Historical_Change",
+            "Historical_Growth_Rate",
+            "Historical_Observation_Count"
+        ],
+        "numeric_features": [
+            "Year",
+            "Year_Index",
+            "Previous_Count",
+            "Year_Gap",
+            "Historical_Mean",
+            "Historical_Std",
+            "Historical_Max",
+            "Rolling_Mean_3",
+            "Lag_2",
+            "Historical_Change",
+            "Historical_Growth_Rate",
+            "Historical_Observation_Count"
+        ],
+        "categorical_features": [
+            "District"
+        ],
+        "target": "Solar_Cooker_Count"
+    },
+    "training": {
+        "split_type": "chronological",
+        "train_end_year": 2017,
+        "validation_end_year": 2019,
+        "training_samples": 162,
+        "validation_samples": 44,
+        "testing_samples": 66,
+        "selection_metric": "Validation RMSE",
+        "evaluation_protocol": "Rolling one-step observed-history evaluation"
+    },
+    "ais": {
+        "algorithm": "Clonal Selection Algorithm",
+        "population_size": 10,
+        "generations": 8,
+        "selected_antibodies": 4,
+        "clone_factor": 3,
+        "mutation_rate": 0.25,
+        "random_replacements": 2,
+        "fitness_function": "Minimize Validation RMSE",
+        "immune_memory": true,
+        "hypermutation": true,
+        "receptor_editing": true,
+        "search_spaces": {
+            "Ridge Regression": {
+                "alpha": [
+                    0.01,
+                    100.0,
+                    "log"
+                ]
+            },
+            "Decision Tree": {
+                "max_depth": [
+                    2,
+                    12,
+                    "int"
+                ],
+                "min_samples_split": [
+                    2,
+                    15,
+                    "int"
+                ],
+                "min_samples_leaf": [
+                    1,
+                    10,
+                    "int"
+                ]
+            },
+            "Random Forest": {
+                "n_estimators": [
+                    50,
+                    250,
+                    "int"
+                ],
+                "max_depth": [
+                    2,
+                    15,
+                    "int"
+                ],
+                "min_samples_split": [
+                    2,
+                    15,
+                    "int"
+                ],
+                "min_samples_leaf": [
+                    1,
+                    10,
+                    "int"
+                ],
+                "max_features": [
+                    0.3,
+                    1.0,
+                    "float"
+                ]
+            },
+            "Extra Trees": {
+                "n_estimators": [
+                    50,
+                    250,
+                    "int"
+                ],
+                "max_depth": [
+                    2,
+                    15,
+                    "int"
+                ],
+                "min_samples_split": [
+                    2,
+                    15,
+                    "int"
+                ],
+                "min_samples_leaf": [
+                    1,
+                    10,
+                    "int"
+                ],
+                "max_features": [
+                    0.3,
+                    1.0,
+                    "float"
+                ]
+            },
+            "Gradient Boosting": {
+                "n_estimators": [
+                    30,
+                    200,
+                    "int"
+                ],
+                "learning_rate": [
+                    0.005,
+                    0.2,
+                    "log"
+                ],
+                "max_depth": [
+                    1,
+                    5,
+                    "int"
+                ],
+                "min_samples_leaf": [
+                    1,
+                    10,
+                    "int"
+                ],
+                "subsample": [
+                    0.6,
+                    1.0,
+                    "float"
+                ]
+            },
+            "AdaBoost": {
+                "n_estimators": [
+                    20,
+                    200,
+                    "int"
+                ],
+                "learning_rate": [
+                    0.005,
+                    1.0,
+                    "log"
+                ]
+            },
+            "Support Vector Regression": {
+                "C": [
+                    0.1,
+                    1000.0,
+                    "log"
+                ],
+                "epsilon": [
+                    0.001,
+                    2.0,
+                    "log"
+                ],
+                "gamma": [
+                    0.0001,
+                    1.0,
+                    "log"
+                ]
+            },
+            "K-Nearest Neighbors": {
+                "n_neighbors": [
+                    2,
+                    20,
+                    "int"
+                ],
+                "p": [
+                    1,
+                    2,
+                    "int"
+                ]
+            },
+            "XGBoost": {
+                "n_estimators": [
+                    30,
+                    200,
+                    "int"
+                ],
+                "learning_rate": [
+                    0.005,
+                    0.2,
+                    "log"
+                ],
+                "max_depth": [
+                    1,
+                    6,
+                    "int"
+                ],
+                "subsample": [
+                    0.6,
+                    1.0,
+                    "float"
+                ],
+                "colsample_bytree": [
+                    0.5,
+                    1.0,
+                    "float"
+                ],
+                "reg_alpha": [
+                    0.0001,
+                    10.0,
+                    "log"
+                ],
+                "reg_lambda": [
+                    0.01,
+                    20.0,
+                    "log"
+                ]
+            }
+        },
+        "ann_search_space": {
+            "units_1": [
+                16,
+                96,
+                "int"
+            ],
+            "units_2": [
+                8,
+                64,
+                "int"
+            ],
+            "units_3": [
+                4,
+                32,
+                "int"
+            ],
+            "dropout": [
+                0.0,
+                0.4,
+                "float"
+            ],
+            "learning_rate": [
+                0.0001,
+                0.01,
+                "log"
+            ],
+            "l2_strength": [
+                1e-05,
+                0.01,
+                "log"
+            ],
+            "batch_size": [
+                8,
+                32,
+                "int"
+            ]
+        }
+    },
+    "ann": {
+        "population_size": 6,
+        "generations": 4,
+        "maximum_epochs": 120,
+        "completed_epochs": 36,
+        "best_parameters": {
+            "units_1": 88,
+            "units_2": 24,
+            "units_3": 32,
+            "dropout": 0.4,
+            "learning_rate": 0.0002930895487715286,
+            "l2_strength": 0.007267092158679777,
+            "batch_size": 31
+        },
+        "target_transformation": "log1p",
+        "inverse_transformation": "expm1"
+    },
+    "best_parameters": {
+        "Ridge Regression": {
+            "alpha": 3.2105133926310208
+        },
+        "Decision Tree": {
+            "max_depth": 2,
+            "min_samples_split": 5,
+            "min_samples_leaf": 2
+        },
+        "Random Forest": {
+            "n_estimators": 61,
+            "max_depth": 2,
+            "min_samples_split": 5,
+            "min_samples_leaf": 6,
+            "max_features": 0.32901025610637524
+        },
+        "Extra Trees": {
+            "n_estimators": 91,
+            "max_depth": 2,
+            "min_samples_split": 9,
+            "min_samples_leaf": 1,
+            "max_features": 0.32999990731626
+        },
+        "Gradient Boosting": {
+            "n_estimators": 48,
+            "learning_rate": 0.012644257080913823,
+            "max_depth": 5,
+            "min_samples_leaf": 8,
+            "subsample": 0.7704130224585264
+        },
+        "AdaBoost": {
+            "n_estimators": 40,
+            "learning_rate": 0.9696861193873406
+        },
+        "Support Vector Regression": {
+            "C": 0.2899427811735963,
+            "epsilon": 0.007566918323775535,
+            "gamma": 0.022222547522227232
+        },
+        "K-Nearest Neighbors": {
+            "n_neighbors": 20,
+            "p": 2
+        },
+        "XGBoost": {
+            "n_estimators": 30,
+            "learning_rate": 0.005000000000000002,
+            "max_depth": 2,
+            "subsample": 0.732632245147588,
+            "colsample_bytree": 0.6199299238654398,
+            "reg_alpha": 5.419024431484987,
+            "reg_lambda": 3.4729739830448922
+        },
+        "Previous Count Baseline": {},
+        "Artificial Neural Network": {
+            "units_1": 88,
+            "units_2": 24,
+            "units_3": 32,
+            "dropout": 0.4,
+            "learning_rate": 0.0002930895487715286,
+            "l2_strength": 0.007267092158679777,
+            "batch_size": 31
+        }
+    },
+    "best_model": {
+        "name": "Artificial Neural Network",
+        "best_ais_model": "Artificial Neural Network",
+        "best_ml_model": "Gradient Boosting",
+        "validation_metrics": {
+            "R2": 0.11981453879075021,
+            "R2_Percentage": 11.981453879075021,
+            "MAE": 6.75454656644301,
+            "MSE": 82.78244283748131,
+            "RMSE": 9.098485744203884,
+            "SMAPE": 95.30841315693567
+        },
+        "test_metrics": {
+            "R2": -128.9800011567297,
+            "R2_Percentage": -12898.00011567297,
+            "MAE": 18.862953373880096,
+            "MSE": 410.35008629645245,
+            "RMSE": 20.257099651639482,
+            "SMAPE": 192.26214723836625
+        },
+        "best_ais_test_metrics": {
+            "R2": -128.9800011567297,
+            "R2_Percentage": -12898.00011567297,
+            "MAE": 18.862953373880096,
+            "MSE": 410.35008629645245,
+            "RMSE": 20.257099651639482,
+            "SMAPE": 192.26214723836625
+        }
+    },
+    "evaluation": {
+        "validation_results": {
+            "Ridge Regression": {
+                "R2": -0.17527217237540293,
+                "R2_Percentage": -17.52721723754029,
+                "MAE": 7.832211431359051,
+                "MSE": 110.53568334846615,
+                "RMSE": 10.51359516761351,
+                "SMAPE": 95.42582129988237
+            },
+            "Decision Tree": {
+                "R2": -0.2702546097575955,
+                "R2_Percentage": -27.02546097575955,
+                "MAE": 9.057239057239057,
+                "MSE": 119.46888951884931,
+                "RMSE": 10.930182501625913,
+                "SMAPE": 99.94985289202745
+            },
+            "Random Forest": {
+                "R2": -0.1904632665516699,
+                "R2_Percentage": -19.04632665516699,
+                "MAE": 8.384875575387552,
+                "MSE": 111.96442301835108,
+                "RMSE": 10.581324256365603,
+                "SMAPE": 94.31171763683122
+            },
+            "Extra Trees": {
+                "R2": -0.18072475428772816,
+                "R2_Percentage": -18.072475428772815,
+                "MAE": 8.422750085141068,
+                "MSE": 111.04850487343616,
+                "RMSE": 10.537955440854557,
+                "SMAPE": 95.12322484085577
+            },
+            "Gradient Boosting": {
+                "R2": 0.025838366362930354,
+                "R2_Percentage": 2.5838366362930354,
+                "MAE": 7.0044642175832585,
+                "MSE": 91.6210086454228,
+                "RMSE": 9.571886368183797,
+                "SMAPE": 100.57463663716204
+            },
+            "AdaBoost": {
+                "R2": -0.30996544887518285,
+                "R2_Percentage": -30.996544887518283,
+                "MAE": 9.279850000507489,
+                "MSE": 123.20373906381195,
+                "RMSE": 11.099717972264518,
+                "SMAPE": 97.81235951982758
+            },
+            "Support Vector Regression": {
+                "R2": 0.01770681934600593,
+                "R2_Percentage": 1.770681934600593,
+                "MAE": 6.75279122980171,
+                "MSE": 92.38578988275889,
+                "RMSE": 9.611752695672049,
+                "SMAPE": 91.66065739084772
+            },
+            "K-Nearest Neighbors": {
+                "R2": -0.5166462976153501,
+                "R2_Percentage": -51.66462976153501,
+                "MAE": 9.968514980587551,
+                "MSE": 142.64230775242552,
+                "RMSE": 11.943295514740708,
+                "SMAPE": 99.48474296732094
+            },
+            "XGBoost": {
+                "R2": -0.06631380317741908,
+                "R2_Percentage": -6.631380317741908,
+                "MAE": 7.555622577667236,
+                "MSE": 100.28802490906715,
+                "RMSE": 10.014390890566792,
+                "SMAPE": 91.80587381254846
+            },
+            "Previous Count Baseline": {
+                "R2": -0.687669908777865,
+                "R2_Percentage": -68.7669908777865,
+                "MAE": 10.227272727272727,
+                "MSE": 158.72727272727272,
+                "RMSE": 12.598701231764833,
+                "SMAPE": 110.76774339462506
+            },
+            "Artificial Neural Network": {
+                "R2": 0.11981453879075021,
+                "R2_Percentage": 11.981453879075021,
+                "MAE": 6.75454656644301,
+                "MSE": 82.78244283748131,
+                "RMSE": 9.098485744203884,
+                "SMAPE": 95.30841315693567
+            }
+        },
+        "test_results": {
+            "Ridge Regression": {
+                "R2": -41.882670194311835,
+                "R2_Percentage": -4188.267019431183,
+                "MAE": 11.202423986485814,
+                "MSE": 135.3816530101415,
+                "RMSE": 11.635362177867155,
+                "SMAPE": 189.25689569746663
+            },
+            "Decision Tree": {
+                "R2": -57.958999454175924,
+                "R2_Percentage": -5795.899945417593,
+                "MAE": 13.526936026936028,
+                "MSE": 186.13502307020826,
+                "RMSE": 13.64313098486591,
+                "SMAPE": 191.18606552154708
+            },
+            "Random Forest": {
+                "R2": -50.514155600676666,
+                "R2_Percentage": -5051.415560067667,
+                "MAE": 12.609515258442203,
+                "MSE": 162.63146644180566,
+                "RMSE": 12.75270427955599,
+                "SMAPE": 190.84141477754824
+            },
+            "Extra Trees": {
+                "R2": -50.23120033668975,
+                "R2_Percentage": -5023.120033668975,
+                "MAE": 12.544774918093918,
+                "MSE": 161.7381696579792,
+                "RMSE": 12.717632234735332,
+                "SMAPE": 190.68655332243165
+            },
+            "Gradient Boosting": {
+                "R2": -21.747191572669365,
+                "R2_Percentage": -2174.7191572669367,
+                "MAE": 7.9122210064485845,
+                "MSE": 71.81344777487352,
+                "RMSE": 8.474281549185957,
+                "SMAPE": 189.02155427077042
+            },
+            "AdaBoost": {
+                "R2": -62.88962521836099,
+                "R2_Percentage": -6288.962521836099,
+                "MAE": 13.99844705923392,
+                "MSE": 201.70113085466028,
+                "RMSE": 14.20215233176508,
+                "SMAPE": 190.59702517376513
+            },
+            "Support Vector Regression": {
+                "R2": -24.515574388681735,
+                "R2_Percentage": -2451.5574388681734,
+                "MAE": 8.833935995822806,
+                "MSE": 80.55330096261505,
+                "RMSE": 8.975149077459106,
+                "SMAPE": 188.8349083547751
+            },
+            "K-Nearest Neighbors": {
+                "R2": -72.70881658166093,
+                "R2_Percentage": -7270.881658166092,
+                "MAE": 15.050313585568771,
+                "MSE": 232.70056143962373,
+                "RMSE": 15.254525932968999,
+                "SMAPE": 192.32706197907007
+            },
+            "XGBoost": {
+                "R2": -36.67885698241199,
+                "R2_Percentage": -3667.8856982411994,
+                "MAE": 10.761227882269656,
+                "MSE": 118.95308568001141,
+                "RMSE": 10.9065615883289,
+                "SMAPE": 189.7675978775581
+            },
+            "Previous Count Baseline": {
+                "R2": -22.06544502617801,
+                "R2_Percentage": -2206.5445026178013,
+                "MAE": 3.484848484848485,
+                "MSE": 72.81818181818181,
+                "RMSE": 8.533357007542918,
+                "SMAPE": 62.38576238576239
+            },
+            "Artificial Neural Network": {
+                "R2": -128.9800011567297,
+                "R2_Percentage": -12898.00011567297,
+                "MAE": 18.862953373880096,
+                "MSE": 410.35008629645245,
+                "RMSE": 20.257099651639482,
+                "SMAPE": 192.26214723836625
+            }
+        }
+    },
+    "forecasting": {
+        "forecast_years": 5,
+        "forecast_start_year": 2023,
+        "forecast_end_year": 2027,
+        "forecast_type": "Recursive Experimental Forecast",
+        "forecast_model": "Artificial Neural Network",
+        "limitations": [
+            "Small historical dataset",
+            "Irregular observation intervals",
+            "Forecasts are not verified demand estimates",
+            "Evaluation models are not refitted on all years"
+        ]
+    },
+    "output_files": {
+        "h5_model": "C:\\Users\\sagni\\Downloads\\Solar Cooker Adoption Forecasting and Sustainable Energy Optimization System\\ais_solar_cooker_model.h5",
+        "pkl_model": "C:\\Users\\sagni\\Downloads\\Solar Cooker Adoption Forecasting and Sustainable Energy Optimization System\\ais_solar_cooker_model.pkl",
+        "yaml_config": "C:\\Users\\sagni\\Downloads\\Solar Cooker Adoption Forecasting and Sustainable Energy Optimization System\\ais_config.yaml",
+        "json_config": "C:\\Users\\sagni\\Downloads\\Solar Cooker Adoption Forecasting and Sustainable Energy Optimization System\\ais_config.json"
+    }
+}

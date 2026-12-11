@@ -1,0 +1,11 @@
+Model,First_Generation_RMSE,Final_Generation_RMSE,Improvement_Percentage
+AdaBoost,11.641986,11.099718,4.657866
+Artificial Neural Network,9.175505,9.098486,0.839401
+Decision Tree,10.930183,10.930183,0.000000
+Extra Trees,11.021186,10.537955,4.384559
+Gradient Boosting,9.647825,9.571886,0.787105
+K-Nearest Neighbors,11.943296,11.943296,0.000000
+Random Forest,11.125636,10.581324,4.892413
+Ridge Regression,10.514872,10.513595,0.012144
+Support Vector Regression,9.654729,9.611753,0.445133
+XGBoost,10.086583,10.014391,0.715722
