@@ -1,0 +1,11 @@
+Model,Best_Validation_RMSE,Best_Parameters,Iterations,Swarm_Size,Unique_Evaluations,Failed_Evaluations
+Ridge Regression,10.513717,"{""alpha"": 3.151728348396618}",8,10,80,0
+Decision Tree,10.930183,"{""max_depth"": 2, ""min_samples_split"": 9, ""min_samples_leaf"": 4}",8,10,59,0
+Random Forest,10.671263,"{""n_estimators"": 116, ""max_depth"": 2, ""min_samples_split"": 5, ""min_samples_leaf"": 9, ""max_features"": 0.4771111661274793}",8,10,80,0
+Extra Trees,10.259797,"{""n_estimators"": 50, ""max_depth"": 2, ""min_samples_split"": 6, ""min_samples_leaf"": 2, ""max_features"": 0.3}",8,10,80,0
+Gradient Boosting,9.571281,"{""n_estimators"": 111, ""learning_rate"": 0.005272649237389187, ""max_depth"": 3, ""min_samples_leaf"": 8, ""subsample"": 0.6441054788234358}",8,10,80,0
+AdaBoost,11.821254,"{""n_estimators"": 140, ""learning_rate"": 0.849928348068113}",8,10,79,0
+Support Vector Regression,9.603497,"{""C"": 0.3542603062963043, ""epsilon"": 0.22315030905704059, ""gamma"": 0.015963435971989796}",8,10,80,0
+K-Nearest Neighbors,11.943296,"{""n_neighbors"": 20, ""p"": 2}",8,10,17,0
+XGBoost,9.775568,"{""n_estimators"": 41, ""learning_rate"": 0.009844748906453385, ""max_depth"": 1, ""subsample"": 0.9913267645530053, ""colsample_bytree"": 0.9469224469796844, ""reg_alpha"": 9.999999999999993, ""reg_lambda"": 1.5089139076101803}",8,10,80,0
+Artificial Neural Network,9.268978,"{""units_1"": 59, ""units_2"": 33, ""units_3"": 20, ""dropout"": 0.07718336400654695, ""learning_rate"": 0.0008172205568203769, ""l2_strength"": 0.0034425109519668497, ""batch_size"": 22}",4,6,24,0
